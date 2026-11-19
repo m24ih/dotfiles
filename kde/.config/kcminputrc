@@ -1,0 +1,18 @@
+[Keyboard]
+NumLock=0
+
+[Libinput][1739][52967][SYNA32E4:00 06CB:CEE7 Touchpad]
+Enabled=true
+NaturalScroll=true
+ScrollFactor=0.3
+
+[Libinput][9610][8209][Glorious Model O Wireless]
+PointerAcceleration=-0.600
+PointerAccelerationProfile=1
+
+[Libinput][9610][8226][Glorious Model O Wireless]
+PointerAcceleration=-0.600
+PointerAccelerationProfile=1
+ScrollButtonLock=true
+ScrollFactor=1
+ScrollMethod=0

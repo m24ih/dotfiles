@@ -1,0 +1,21 @@
+MenuBar=Disabled
+
+[ExtractDialog]
+1920x1080 screen: Height=540
+1920x1080 screen: Width=1256
+
+[General]
+GlobalViewProps=false
+OpenExternallyCalledFolderInNewTab=true
+Version=202
+ViewPropsTimestamp=2026,8,17,20,41,1.044
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=ffmpegthumbnailer,apkthumbnail,glycin-image-rs,appimagethumbnail,audiothumbnail,glycin-heif,blenderthumbnail,comicbookthumbnail,cursorthumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,directorythumbnail,fontthumbnail,imagethumbnail,jpegthumbnail,glycin-jxl,kraorathumbnail,windowsexethumbnail,windowsimagethumbnail,gsf-office,mobithumbnail,opendocumentthumbnail,gsthumbnail,rawthumbnail,ffmpegthumbnailer-audio,glycin-svg,svgthumbnail,ffmpegthumbs

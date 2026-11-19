@@ -183,7 +183,7 @@ Her paket kendi dizininde `~` (home) yapısını taklit eder. Özel notlar ve de
 | [`fastfetch/`](fastfetch/) | Sistem bilgi aracı & otomatik dağıtım logosu | [📖 İncele](fastfetch/README.md) |
 | [`fish/`](fish/) | Fish shell yapılandırması, fonksiyonlar & alias'lar | [📖 İncele](fish/README.md) |
 | [`ghostty/`](ghostty/) | Modern GPU terminal emülatörü | [📖 İncele](ghostty/README.md) |
-| [`kde/`](kde/) | KDE Plasma (KWin) pencere kuralları (`kwinrulesrc`) | [📖 İncele](kde/README.md) |
+| [`kde/`](kde/) | KDE Plasma ayarları (`kwinrulesrc`, kısayollar, giriş, güç, bildirim, locale, Dolphin) | [📖 İncele](kde/README.md) |
 | [`kitty/`](kitty/) | Özelleştirilebilir terminal emülatörü | [📖 İncele](kitty/README.md) |
 | [`mango/`](mango/) | MangoWM hafif ve akıcı Wayland pencere yöneticisi | [📖 İncele](mango/README.md) |
 | [`niri/`](niri/) | Niri scrollable tiling Wayland compositor | [📖 İncele](niri/README.md) |
