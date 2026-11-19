@@ -10,7 +10,7 @@ Tüm sistem [GNU Stow](https://www.gnu.org/software/stow/) ile modüler paketler
 - [🚀 Hızlı Kurulum](#-hızlı-kurulum)
 - [🧩 Modüler Kurulum Seçenekleri](#-modüler-kurulum-seçenekleri)
   - [Komut Satırı Bayrakları (CLI Flags)](#komut-satırı-bayrakları-cli-flags)
-  - [Desteklenen Modüller (22 Adet)](#desteklenen-modüller-22-adet)
+  - [Desteklenen Modüller (23 Adet)](#desteklenen-modüller-23-adet)
 - [📦 Modüler Paket Yapısı (packages/)](#-modüler-paket-yapısı-packages)
 - [📂 Dotfiles Dizin Yapısı & GNU Stow](#-dotfiles-dizin-yapısı--gnu-stow)
 - [🔐 Gizlilik & Manuel Yapılacaklar (Secrets)](#-gizlilik--manuel-yapılacaklar-secrets)
@@ -76,7 +76,7 @@ Yeni formatlanmış bir sisteme geçerken:
 # 3. Hızlı Varsayılan Kurulum (Soru sormadan 13 varsayılan [Y] bileşeni kurar)
 ./install.sh --default
 
-# 4. Tam Kurulum (Soru sormadan tüm 22 bileşeni kurar)
+# 4. Tam Kurulum (Soru sormadan tüm 23 bileşeni kurar)
 ./install.sh --all
 
 # 5. Seçici Modül Kurulumu (Yalnızca belirtilen modülleri kurar)
@@ -95,17 +95,18 @@ Yeni formatlanmış bir sisteme geçerken:
 | :--- | :---: | :--- |
 | `--dry-run` | `-n` | **Simülasyon Modu:** Hiçbir paket kurmaz, dosya bağlamaz veya betik çalıştırmaz; 4 fazlı yürütme planını detaylı olarak ekrana yazdırır. |
 | `--default` | `-d` | **Varsayılan Mod:** Soru sormadan onaylanan 13 varsayılan modülü (`ghostty`, `fish`, `zsh`, `nvim`, `browser`, `social`, `dev`, `productivity`, `media`, `networking`, `services`, `fonts`, `base_cli`) doğrudan kurar. |
-| `--all` | `-a` | **Tam Mod:** Soru sormadan sistemdeki tüm 22 modülü eksiksiz olarak kurar. |
+| `--all` | `-a` | **Tam Mod:** Soru sormadan sistemdeki tüm 23 modülü eksiksiz olarak kurar. |
 | `--help` | `-h` | **Yardım:** Kullanım yönergelerini, tüm bayrakları ve desteklenen modül listesini yazdırır. |
 | `<modül...>` | - | **Pozisyonel Modül Argümanları:** Sihirbazı atlayarak yalnızca argüman olarak verilen modülleri kurar (`--dry-run` ile birleştirilebilir). |
 
-### Desteklenen Modüller (22 Adet)
+### Desteklenen Modüller (23 Adet)
 
-Kurulum motoru 5 ana kategoride toplam 22 modül destekler:
+Kurulum motoru 5 ana kategoride toplam 23 modül destekler:
 
 | Kategori | Modül | Varsayılan | Açıklama | Paket Listesi | Stow Paketi |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| **Masaüstü & Pencere Yöneticileri** | `niri` | `[y/N]` | Niri kaydırmalı (scrollable-tiling) Wayland compositor | `packages/niri.txt` | `niri` |
+| **Masaüstü & Pencere Yöneticileri** | `kde` | `[Y/n]` (KDE'de) | KDE Plasma (KWin) pencere kuralları | - | `kde` |
+| | `niri` | `[y/N]` | Niri kaydırmalı (scrollable-tiling) Wayland compositor | `packages/niri.txt` | `niri` |
 | | `mango` | `[y/N]` | MangoWM hafif ve akıcı Wayland pencere yöneticisi | `packages/mango.txt` | `mango` |
 | **Terminal Emülatörleri** | `ghostty` | `[Y/n]` | Ghostty modern GPU hızlandırmalı terminal | `packages/ghostty.txt` | `ghostty` |
 | | `kitty` | `[y/N]` | Kitty GPU hızlandırmalı terminal emülatörü | `packages/kitty.txt` | `kitty` |
@@ -182,6 +183,7 @@ Her paket kendi dizininde `~` (home) yapısını taklit eder. Özel notlar ve de
 | [`fastfetch/`](fastfetch/) | Sistem bilgi aracı & otomatik dağıtım logosu | [📖 İncele](fastfetch/README.md) |
 | [`fish/`](fish/) | Fish shell yapılandırması, fonksiyonlar & alias'lar | [📖 İncele](fish/README.md) |
 | [`ghostty/`](ghostty/) | Modern GPU terminal emülatörü | [📖 İncele](ghostty/README.md) |
+| [`kde/`](kde/) | KDE Plasma (KWin) pencere kuralları (`kwinrulesrc`) | [📖 İncele](kde/README.md) |
 | [`kitty/`](kitty/) | Özelleştirilebilir terminal emülatörü | [📖 İncele](kitty/README.md) |
 | [`mango/`](mango/) | MangoWM hafif ve akıcı Wayland pencere yöneticisi | [📖 İncele](mango/README.md) |
 | [`niri/`](niri/) | Niri scrollable tiling Wayland compositor | [📖 İncele](niri/README.md) |

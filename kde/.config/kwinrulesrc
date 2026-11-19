@@ -1,0 +1,61 @@
+[101ef03c-9c82-440f-b9f3-e6be51632e5f]
+Description=Application settings for proton-pass
+excludefromcapture=true
+excludefromcapturerule=3
+wmclass=electron proton-pass
+wmclasscomplete=true
+wmclassmatch=1
+
+[244f0816-5eac-4c68-8f60-6c2044eb17b7]
+Description=Application settings for bitwarden
+excludefromcapture=true
+excludefromcapturerule=3
+types=1
+wmclass=Bitwarden
+wmclasscomplete=true
+wmclassmatch=1
+
+[3cb94f13-6573-4d66-b765-dbb29df2ce97]
+Description=Application settings for md.obsidian.Obsidian
+wmclass=md.obsidian.Obsidian
+wmclasscomplete=true
+wmclassmatch=1
+
+[7157f168-d0c0-42e0-b4fa-36981abbcc8b]
+Description=Vivaldi Picture-in-Picture Always on Top
+above=true
+aboverule=3
+title=Picture in picture
+titlematch=1
+wmclass=vivaldi-bin
+wmclassmatch=1
+
+[851e5dbf-cbae-4d51-8367-824fa69d6db2]
+Description=Application settings for org.keepassxc.KeePassXC
+excludefromcapture=true
+excludefromcapturerule=3
+wmclass=keepassxc org.keepassxc.KeePassXC
+wmclasscomplete=true
+wmclassmatch=1
+
+[General]
+Order=3cb94f13-6573-4d66-b765-dbb29df2ce97,851e5dbf-cbae-4d51-8367-824fa69d6db2,b935f93e-c754-41ca-9d7b-04ab3e601955,101ef03c-9c82-440f-b9f3-e6be51632e5f,244f0816-5eac-4c68-8f60-6c2044eb17b7,fe06f700-35a2-4ffe-af8a-a5ea68e5d7e2,7157f168-d0c0-42e0-b4fa-36981abbcc8b
+
+[b935f93e-c754-41ca-9d7b-04ab3e601955]
+Description=Window settings for Bitwarden
+excludefromcapture=true
+excludefromcapturerule=3
+title=Bitwarden
+types=1
+wmclass=\sBitwarden
+wmclasscomplete=true
+wmclassmatch=1
+
+[fe06f700-35a2-4ffe-af8a-a5ea68e5d7e2]
+Description=Fladder Maximized
+maximizehoriz=true
+maximizehorizrule=3
+maximizevert=true
+maximizevertrule=3
+wmclass=Fladder
+wmclassmatch=1

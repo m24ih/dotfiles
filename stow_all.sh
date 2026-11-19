@@ -49,6 +49,7 @@ else
         fastfetch
         fish
         ghostty
+        kde
         kitty
         mango
         niri

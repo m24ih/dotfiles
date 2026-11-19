@@ -86,6 +86,7 @@ NC='\033[0m' # No Color
 # Bileşen Kaydı (Component Registry)
 # -----------------------------------------------------------------
 ALL_MODULES=(
+    kde
     niri
     mango
     ghostty
@@ -143,6 +144,7 @@ contains_element() {
 
 get_module_title() {
     case "$1" in
+        kde)          echo "KDE Plasma Pencere Kuralları (KWin)" ;;
         niri)         echo "Niri Pencere Yöneticisi" ;;
         mango)        echo "MangoWM Pencere Yöneticisi" ;;
         ghostty)      echo "Ghostty Terminal Emülatörü" ;;
@@ -205,6 +207,7 @@ get_module_package_file() {
 
 get_module_stow_packages() {
     case "$1" in
+        kde)          echo "kde" ;;
         niri)         echo "niri" ;;
         mango)        echo "mango" ;;
         ghostty)      echo "ghostty" ;;
@@ -324,7 +327,7 @@ show_help() {
     echo -e "  ${GREEN}-h, --help${NC}         Bu yardım mesajını gösterir ve çıkar.\n"
     echo -e "${BOLD}KULLANILABİLİR MODÜLLER:${NC}"
     echo -e "  ${PURPLE}Masaüstü & Pencere Yöneticileri:${NC}"
-    echo -e "    niri, mango"
+    echo -e "    kde, niri, mango"
     echo -e "  ${PURPLE}Terminal Emülatörleri:${NC}"
     echo -e "    ghostty, kitty"
     echo -e "  ${PURPLE}Kabuk, Editör & CLI:${NC}"
@@ -423,6 +426,16 @@ run_wizard() {
 
     # Kategori 1: Masaüstü & Pencere Yöneticileri (Compositors)
     print_category "1" "Masaüstü & Pencere Yöneticileri (Compositors)"
+    if [ "$DETECTED_DE" = "kde" ]; then
+        echo -e "   ${GREEN}ℹ️  KDE Plasma sisteminizde aktif görünüyor.${NC}"
+        if ask_yn "KDE Plasma (KWin) pencere kuralları uygulansın mı?" "Y"; then
+            SELECTED_MODULES+=("kde")
+        fi
+    else
+        if ask_yn "KDE Plasma (KWin) pencere kuralları uygulansın mı?" "N"; then
+            SELECTED_MODULES+=("kde")
+        fi
+    fi
     if ask_yn "Niri kaydırmalı (scrollable-tiling) pencere yöneticisi kurulsun mu?" "N"; then
         SELECTED_MODULES+=("niri")
     fi
