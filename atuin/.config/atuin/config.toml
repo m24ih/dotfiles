@@ -3,7 +3,7 @@
 # Sync: disabled until self-hosted server is configured
 auto_sync = false
 sync_frequency = "10m"
-# sync_address = "http://100.67.32.1:8888" # or "https://atuin.melihak.me"
+sync_address = "http://100.67.32.1:8888"
 
 # Updates handled by pacman/yay
 update_check = false
