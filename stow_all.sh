@@ -45,6 +45,7 @@ if [ $# -gt 0 ]; then
 else
     TARGET_PACKAGES=(
         antigravity
+        atuin
         btop
         fastfetch
         fish

@@ -18,3 +18,4 @@ ripgrep
 fd
 gitleaks
 ydotool
+atuin

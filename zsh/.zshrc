@@ -570,6 +570,11 @@ bindkey "$terminfo[kcud1]" history-substring-search-down 2>/dev/null
 # Düzenleme Kısayolları
 bindkey '^Z' undo 2>/dev/null
 
+# Atuin geçmiş araması (yalnız Ctrl+R; yukarı ok zsh-history-substring-search'te kalır)
+if [[ -o interactive ]] && command -v atuin &>/dev/null; then
+  eval "$(atuin init zsh --disable-up-arrow)"
+fi
+
 # Vi Moduna göre İmleç Şeklini Değiştir (Normal Mod: Blok [█], Ekleme Modu: Çizgi [|])
 function zle-keymap-select {
   if [[ ${KEYMAP} == vicmd ]] || [[ $1 = 'block' ]]; then

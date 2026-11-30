@@ -1,0 +1,32 @@
+## Atuin Secure Configuration (managed via dotfiles + GNU Stow)
+
+# Sync: disabled until self-hosted server is configured
+auto_sync = false
+sync_frequency = "10m"
+# sync_address = "http://100.67.32.1:8888" # or "https://atuin.melihak.me"
+
+# Updates handled by pacman/yay
+update_check = false
+
+# Search & UI
+search_mode = "fuzzy"
+filter_mode = "global"
+filter_mode_shell_up_key_binding = "session"
+style = "compact"
+inline_height = 20
+show_help = true
+
+# Safety: pressing Enter inserts command into prompt instead of executing immediately
+enter_accept = false
+
+# Security: filter secrets and sensitive commands from history
+secrets_filter = true
+history_filter = [
+  "(?i)(password|passwd|secret|token|api[_-]?key|bearer|private[_-]?key)=",
+  "^\\s*(export|set\\s+-gx?)\\s+\\S*(KEY|TOKEN|SECRET|PASS|AUTH|CRED|PWD)\\S*=",
+  "^\\s*curl\\s+.*(-u|--user|Authorization:|Bearer\\s|X-Api-Key|api[_-]?key)",
+  "^\\s*(gpg|pass|age|openssl|ssh-keygen|systemd-creds)\\b",
+  "^\\s*atuin\\s+(login|register|key)\\b",
+  "^\\s*rclone\\s+config\\b",
+  "^\\s*restic\\s+.*--password",
+]

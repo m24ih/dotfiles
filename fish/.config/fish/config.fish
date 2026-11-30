@@ -582,3 +582,8 @@ bind '$' __history_previous_command_arguments
 
 # Ctrl+f -> zoxide interactive search
 bind \cf 'commandline -i "zi"; commandline -f execute'
+
+# Atuin shell history (Ctrl+R only, keep native Up arrow)
+if status is-interactive; and command -v atuin >/dev/null 2>&1
+    atuin init fish --disable-up-arrow | source
+end
