@@ -1,7 +1,7 @@
 ## Atuin Secure Configuration (managed via dotfiles + GNU Stow)
 
-# Sync: disabled until self-hosted server is configured
-auto_sync = false
+# Sync: enabled over Tailscale
+auto_sync = true
 sync_frequency = "10m"
 sync_address = "http://100.67.32.1:8888"
 
