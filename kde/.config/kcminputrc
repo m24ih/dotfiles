@@ -6,6 +6,9 @@ Enabled=true
 NaturalScroll=true
 ScrollFactor=0.3
 
+[Libinput][4617][4][libvirtualhid Touchscreen]
+OutputUuid=682bc97c-9db7-47c6-b3b8-240ee2e5abcb
+
 [Libinput][9610][8209][Glorious Model O Wireless]
 PointerAcceleration=-0.600
 PointerAccelerationProfile=1

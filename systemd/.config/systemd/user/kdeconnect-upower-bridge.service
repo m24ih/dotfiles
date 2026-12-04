@@ -1,0 +1,11 @@
+[Unit]
+Description=KDE Connect Galaxy Tab S9+ UPower Battery Bridge
+After=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/melih/.local/bin/kdeconnect-upower-bridge.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

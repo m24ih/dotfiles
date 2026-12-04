@@ -1,0 +1,12 @@
+[Unit]
+Description=Media Sync jellyfin-webhook
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/jellyfin-webhook-listener
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

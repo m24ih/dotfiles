@@ -21,6 +21,13 @@ ShowInHistory=false
 
 [Applications][dev.lizardbyte.app.Sunshine]
 Seen=true
+ShowPopupsInDndMode=true
+
+[Applications][droidloom-70c0bd4a6e3f1ac1f5f8ce9e868c58d4]
+Seen=true
+
+[Applications][droidloom-ee1c6a3d850841b23d498460f894f6e4]
+Seen=true
 
 [Applications][heroic]
 Seen=true
@@ -41,6 +48,9 @@ Seen=true
 Seen=true
 
 [Applications][vivaldi-stable]
+Seen=true
+
+[Applications][waydroid.com.android.vending]
 Seen=true
 
 [Applications][waydroid.com.aurora.store]

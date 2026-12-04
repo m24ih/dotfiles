@@ -1,10 +1,15 @@
 [Unit]
 Description=Yamtrack to Obsidian Journal & Media Synchronization
 After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
 
 [Service]
 Type=oneshot
 ExecStart=/home/melih/.local/bin/yamtrack-obsidian-sync --days 3
+Restart=on-failure
+RestartSec=30s
 StandardOutput=journal
 StandardError=journal
 

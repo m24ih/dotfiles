@@ -1,0 +1,7 @@
+[Unit]
+Description=Media Sync jellyfin
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/jellyfin-obsidian-sync

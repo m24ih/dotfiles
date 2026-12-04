@@ -1,0 +1,13 @@
+[Unit]
+Description=Schedule Beyin operations snapshots
+
+[Timer]
+OnCalendar=*-*-* 08:30:00
+OnCalendar=*-*-* 14:00:00
+OnCalendar=*-*-* 20:00:00
+OnCalendar=*-*-* 23:55:00
+Persistent=true
+RandomizedDelaySec=30
+
+[Install]
+WantedBy=timers.target

@@ -39,7 +39,14 @@ wmclasscomplete=true
 wmclassmatch=1
 
 [General]
-Order=3cb94f13-6573-4d66-b765-dbb29df2ce97,851e5dbf-cbae-4d51-8367-824fa69d6db2,b935f93e-c754-41ca-9d7b-04ab3e601955,101ef03c-9c82-440f-b9f3-e6be51632e5f,244f0816-5eac-4c68-8f60-6c2044eb17b7,fe06f700-35a2-4ffe-af8a-a5ea68e5d7e2,7157f168-d0c0-42e0-b4fa-36981abbcc8b
+Order=a4f9d2c1-8b3e-47a0-9c5f-2e1d6b804a12,3cb94f13-6573-4d66-b765-dbb29df2ce97,851e5dbf-cbae-4d51-8367-824fa69d6db2,b935f93e-c754-41ca-9d7b-04ab3e601955,101ef03c-9c82-440f-b9f3-e6be51632e5f,244f0816-5eac-4c68-8f60-6c2044eb17b7,fe06f700-35a2-4ffe-af8a-a5ea68e5d7e2,7157f168-d0c0-42e0-b4fa-36981abbcc8b
+
+[a4f9d2c1-8b3e-47a0-9c5f-2e1d6b804a12]
+Description=Antigravity (2. Hesap) on Virtual-TabletEkran
+screen=0
+screenrule=2
+wmclass=antigrav-02
+wmclassmatch=1
 
 [b935f93e-c754-41ca-9d7b-04ab3e601955]
 Description=Window settings for Bitwarden

@@ -1,0 +1,14 @@
+[Unit]
+Description=Local Second Brain MCP Server (beyin-mcp)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/melih/Projects/beyin-mcp
+EnvironmentFile=/home/melih/Projects/beyin-mcp/.env
+ExecStart=/home/melih/Projects/beyin-mcp/.venv/bin/python -m uvicorn server:app --host 127.0.0.1 --port 8010
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=default.target

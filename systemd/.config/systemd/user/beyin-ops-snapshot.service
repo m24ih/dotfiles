@@ -1,0 +1,6 @@
+[Unit]
+Description=Collect Beyin operations snapshots
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/env PYTHONPATH=/home/melih/Projects/beyin-ops/src /usr/bin/python3 -m beyin_ops.cli collect --catch-up-yesterday

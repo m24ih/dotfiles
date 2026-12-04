@@ -1,0 +1,10 @@
+[Unit]
+Description=Watch Media Sync games
+
+[Path]
+PathChanged=%h/.local/share/Steam/userdata/193491402/config/localconfig.vdf
+PathChanged=%h/.local/state/faugus-launcher/running-games.json
+PathChanged=%h/.config/heroic/store/timestamp.json
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,15 @@
+[Unit]
+Description=Laya Reranker Local Service (CPU)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/melih/Projects/laya
+Environment="CUDA_VISIBLE_DEVICES="
+Environment="PYTHONUNBUFFERED=1"
+ExecStart=/home/melih/Projects/laya/.venv/bin/python -m laya.serve --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=default.target

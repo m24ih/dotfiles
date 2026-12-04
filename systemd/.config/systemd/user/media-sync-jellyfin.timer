@@ -1,0 +1,10 @@
+[Unit]
+Description=Schedule Media Sync jellyfin
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

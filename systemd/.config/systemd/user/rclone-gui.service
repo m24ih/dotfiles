@@ -1,0 +1,18 @@
+[Unit]
+Description=Rclone Web GUI (Local)
+Wants=network-online.target rclone-gdrive.service
+After=network-online.target rclone-gdrive.service
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=10
+Environment=RCLONE_CONFIG=%h/.config/rclone/rclone.conf
+ExecStart=/usr/bin/rclone gui %h/.local/share/rclone-dashboard/build \
+    --no-open-browser \
+    --addr 127.0.0.1:5580 \
+    --api-addr 127.0.0.1:5579 \
+    --no-auth
+
+[Install]
+WantedBy=default.target

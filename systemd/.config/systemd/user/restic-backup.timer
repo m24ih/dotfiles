@@ -1,6 +1,5 @@
 [Unit]
 Description=Weekly Restic Backup to Google Drive
-Persistent=true
 
 [Timer]
 # Her Pazar gece 03:00'te tetiklenir

@@ -1,0 +1,12 @@
+[Unit]
+Description=Local Multimodal Semantic Search Daemon (Vicinae + KRunner)
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/home/melih/.local/bin/semsearch-daemon
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

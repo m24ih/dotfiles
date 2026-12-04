@@ -1,0 +1,9 @@
+[Unit]
+Description=Media Sync games
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=-%h/.local/bin/games-obsidian-sync
+ExecStart=-%h/.local/bin/faugus-yamtrack-sync
+ExecStart=-%h/.local/bin/heroic-yamtrack-sync
