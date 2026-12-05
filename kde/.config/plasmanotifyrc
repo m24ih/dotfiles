@@ -38,6 +38,9 @@ Seen=true
 [Applications][org.gnome.Boxes]
 Seen=true
 
+[Applications][org.nicotine_plus.Nicotine]
+Seen=true
+
 [Applications][org.qbittorrent.qBittorrent]
 Seen=true
 

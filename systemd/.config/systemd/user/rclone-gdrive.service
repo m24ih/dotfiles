@@ -32,8 +32,8 @@ ExecStart=/usr/bin/rclone mount gdrive:/ /mnt/GoogleDrive \
      --buffer-size 128M \
      --bind 0.0.0.0 \
      --timeout 5m \
-     --transfers 2 \
-     --bwlimit 950k:off \
+     --transfers 8 \
+     --bwlimit 1050k:off \
      --log-level NOTICE \
      --log-file %h/logs/rclone-gdrive.log \
      --rc --rc-addr=localhost:5572 \
