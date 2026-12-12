@@ -4,7 +4,7 @@ Bu dizin, donanım optimizasyonları, ağ yapılandırmaları, güvenlik ayarlar
 
 ---
 
-## 📋 Betik Kataloğu (14 Adet)
+## 📋 Betik Kataloğu (15 Adet)
 
 | Betik | Yetki | Açıklama |
 | :--- | :---: | :--- |
@@ -17,6 +17,7 @@ Bu dizin, donanım optimizasyonları, ağ yapılandırmaları, güvenlik ayarlar
 | [`setup_sshd.sh`](setup_sshd.sh) | `sudo` | SSH sunucusuna (`sshd`) yerel ağ dışından parola ile girişi engelleyen güvenlik kurallarını kurar. |
 | [`setup_1password.sh`](setup_1password.sh) | `sudo` | 1Password için özel tarayıcı izinlerini (`/etc/1password/custom_allowed_browsers`) yapılandırır. |
 | [`setup_keychron.sh`](setup_keychron.sh) | `sudo` | Keychron kablosuz/kablolu mekanik klavye modunu ve Bluetooth bağlantı parametrelerini optimize eder. |
+| [`setup_rog_ssd.sh`](setup_rog_ssd.sh) | `sudo` | Asus ROG Strix Arion harici SSD (`/mnt/ROG_SSD`) için `/etc/fstab` (`users,exec,commit=2,x-gvfs-show`) ve `udev` (`mnt-ROG_SSD.mount`) otomatik bağlama kurulumunu yapar. |
 | [`setup_fkeys.sh`](setup_fkeys.sh) | `sudo` | Apple / Mac düzenli klavyelerde Fn tuşlarının varsayılan olarak F1-F12 gibi davranmasını sağlar. |
 | [`switch_to_iwd.sh`](switch_to_iwd.sh) | `sudo` | NetworkManager için wpa_supplicant yerine daha düşük gecikmeli ve kararlı `iwd` Wi-Fi motoruna geçiş sağlar. |
 | [`setup_warp.sh`](setup_warp.sh) | Kullanıcı | Cloudflare WARP istemcisi için split-tunneling ve yerel ağ rotalama ayarlarını yapar. |
