@@ -1,0 +1,312 @@
+{
+    "_version": 4,
+    "rules": [
+        {
+            "actions": [
+                {
+                    "type": "excludePlacement"
+                }
+            ],
+            "enabled": true,
+            "id": "{526b77ac-d1b7-5049-83c9-0aba30cfa604}",
+            "match": {
+                "all": [
+                    {
+                        "field": "windowClass",
+                        "op": "endsWith",
+                        "value": "steam"
+                    },
+                    {
+                        "any": [
+                            {
+                                "field": "title",
+                                "op": "contains",
+                                "value": "notificationtoasts"
+                            },
+                            {
+                                "field": "windowClass",
+                                "op": "contains",
+                                "value": "notificationtoasts"
+                            },
+                            {
+                                "field": "isResizable",
+                                "op": "equals",
+                                "value": false
+                            }
+                        ]
+                    }
+                ]
+            },
+            "name": "Steam notifications and dialogs",
+            "priority": 599
+        },
+        {
+            "actions": [
+                {
+                    "type": "excludeOwnWorkspace"
+                }
+            ],
+            "enabled": true,
+            "id": "{22f91005-ec73-5cfe-8922-4a45c67c7963}",
+            "match": {
+                "all": [
+                    {
+                        "field": "appId",
+                        "op": "equals",
+                        "value": "org.kde.spectacle"
+                    },
+                    {
+                        "field": "windowTag",
+                        "op": "equals",
+                        "value": "region-editor"
+                    }
+                ]
+            },
+            "name": "Spectacle region selector",
+            "priority": 299
+        },
+        {
+            "actions": [
+                {
+                    "type": "excludeOwnWorkspace"
+                }
+            ],
+            "enabled": true,
+            "id": "{c7de7c73-16c2-523c-8f07-2ea0f32b7070}",
+            "match": {
+                "all": [
+                    {
+                        "any": [
+                            {
+                                "field": "appId",
+                                "op": "equals",
+                                "value": "flameshot"
+                            },
+                            {
+                                "field": "appId",
+                                "op": "equals",
+                                "value": "org.flameshot.flameshot"
+                            }
+                        ]
+                    },
+                    {
+                        "field": "isFullscreen",
+                        "op": "equals",
+                        "value": true
+                    }
+                ]
+            },
+            "name": "Flameshot capture",
+            "priority": 598
+        },
+        {
+            "actions": [
+                {
+                    "type": "excludeOwnWorkspace"
+                }
+            ],
+            "enabled": true,
+            "id": "{114c5470-0a05-595e-9087-5c2dd421add2}",
+            "match": {
+                "all": [
+                    {
+                        "field": "appId",
+                        "op": "equals",
+                        "value": "org.freedesktop.impl.portal.desktop.kde"
+                    },
+                    {
+                        "field": "isFullscreen",
+                        "op": "equals",
+                        "value": true
+                    }
+                ]
+            },
+            "name": "Screen cast region selector",
+            "priority": 298
+        },
+        {
+            "actions": [
+                {
+                    "type": "excludePlacement"
+                }
+            ],
+            "enabled": true,
+            "id": "{7a9e3c1b-2d4f-4a8e-9b1c-0f3e5a7c9d01}",
+            "match": {
+                "all": [
+                    {
+                        "field": "windowClass",
+                        "op": "contains",
+                        "value": "vivaldi-bin"
+                    },
+                    {
+                        "field": "title",
+                        "op": "contains",
+                        "value": "Picture in picture"
+                    }
+                ]
+            },
+            "name": "Vivaldi Picture-in-Picture",
+            "priority": 597
+        },
+        {
+            "actions": [
+                {
+                    "type": "excludePlacement"
+                }
+            ],
+            "enabled": true,
+            "id": "{8b0f4d2c-3e5a-4b9f-8c2d-1a4f6b8d0e02}",
+            "match": {
+                "all": [
+                    {
+                        "field": "windowClass",
+                        "op": "contains",
+                        "value": "keepassxc"
+                    },
+                    {
+                        "field": "isResizable",
+                        "op": "equals",
+                        "value": false
+                    }
+                ]
+            },
+            "name": "KeePassXC non-resizable dialogs",
+            "priority": 596
+        },
+        {
+            "actions": [
+                {
+                    "mode": "snapping",
+                    "type": "setEngineMode"
+                },
+                {
+                    "layoutId": "{6535c0de-1080-4f11-9327-718a7c009745}",
+                    "type": "setSnappingLayout"
+                }
+            ],
+            "enabled": true,
+            "id": "{9c1a5e3d-4f6b-4c0a-9d3e-2b5a7c9e1f03}",
+            "match": {
+                "all": [
+                    {
+                        "field": "screenId",
+                        "op": "equals",
+                        "value": "BOE:eDP-1"
+                    },
+                    {
+                        "any": [
+                            {
+                                "field": "virtualDesktop",
+                                "op": "equals",
+                                "value": 3
+                            },
+                            {
+                                "field": "virtualDesktop",
+                                "op": "equals",
+                                "value": 4
+                            },
+                            {
+                                "field": "virtualDesktop",
+                                "op": "equals",
+                                "value": 5
+                            }
+                        ]
+                    }
+                ]
+            },
+            "name": "Coding Desktops 3-5 (65/35)",
+            "priority": 400
+        },
+        {
+            "actions": [
+                {
+                    "mode": "snapping",
+                    "type": "setEngineMode"
+                },
+                {
+                    "layoutId": "{2bd3c71a-1609-4641-bbe2-b9c1284fcdc1}",
+                    "type": "setSnappingLayout"
+                }
+            ],
+            "enabled": true,
+            "id": "{ad2b6f4e-5a7c-4d1b-8e4f-3c6b8d0f2a04}",
+            "match": {
+                "all": [
+                    {
+                        "field": "screenId",
+                        "op": "equals",
+                        "value": "BOE:eDP-1"
+                    },
+                    {
+                        "field": "virtualDesktop",
+                        "op": "equals",
+                        "value": 1
+                    }
+                ]
+            },
+            "name": "Browser Desktop 1 (50/50)",
+            "priority": 399
+        },
+        {
+            "actions": [
+                {
+                    "mode": "snapping",
+                    "type": "setEngineMode"
+                },
+                {
+                    "layoutId": "{2bd3c71a-1609-4641-bbe2-b9c1284fcdc1}",
+                    "type": "setSnappingLayout"
+                }
+            ],
+            "enabled": true,
+            "id": "{be3c705f-6b8d-4e2c-9f5a-4d7c9e1a3b05}",
+            "match": {
+                "all": [
+                    {
+                        "field": "screenId",
+                        "op": "contains",
+                        "value": "Virtual-TabletEkran"
+                    }
+                ]
+            },
+            "name": "Galaxy Tab S9+ Virtual Monitor (50/50)",
+            "priority": 398
+        },
+        {
+            "actions": [
+                {
+                    "mode": "snapping",
+                    "type": "setEngineMode"
+                },
+                {
+                    "layoutId": "{fd7429e9-5916-48af-a354-0eb0b949992b}",
+                    "type": "setSnappingLayout"
+                }
+            ],
+            "enabled": true,
+            "id": "{95058070-2f6c-5db4-9349-5e2523b56481}",
+            "match": {
+                "all": [
+                    {
+                        "field": "screenId",
+                        "op": "equals",
+                        "value": "BOE:eDP-1"
+                    },
+                    {
+                        "field": "virtualDesktop",
+                        "op": "equals",
+                        "value": 3
+                    },
+                    {
+                        "field": "activity",
+                        "op": "equals",
+                        "value": "0a60dd7f-09c2-46d8-b606-8dc836ac41be"
+                    }
+                ]
+            },
+            "name": "",
+            "priority": 401
+        }
+    ]
+}

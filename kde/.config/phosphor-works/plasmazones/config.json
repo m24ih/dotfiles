@@ -1,0 +1,99 @@
+{
+    "Animations": {
+        "Enabled": false
+    },
+    "Gaps": {
+        "Bottom": 0,
+        "Inner": 0,
+        "Left": 0,
+        "Outer": 0,
+        "Right": 0,
+        "Top": 0
+    },
+    "Scrolling": {
+        "Behavior": {
+            "DragScroll": {
+                "Enabled": false
+            },
+            "RestoreFloatedOnLogin": false,
+            "RestoreOnLogin": false
+        },
+        "DropIndicator": {
+            "BorderColor": "#b3ffffff",
+            "Color": "#40ffffff",
+            "Enabled": false,
+            "Radius": 4,
+            "Width": 1
+        },
+        "Enabled": false,
+        "TabIndicator": {
+            "Enabled": false
+        },
+        "WheelFocusEnabled": false,
+        "ZoneSelector": {
+            "Enabled": false
+        }
+    },
+    "Shortcuts": {
+        "Global": {
+            "QuickLayout1": "",
+            "QuickLayout2": "",
+            "QuickLayout3": "",
+            "QuickLayout4": "",
+            "QuickLayout5": "",
+            "QuickLayout6": "",
+            "QuickLayout7": "",
+            "QuickLayout8": "",
+            "QuickLayout9": ""
+        }
+    },
+    "Snapping": {
+        "Behavior": {
+            "ToggleActivation": true,
+            "Triggers": [
+                {
+                    "modifier": 0,
+                    "mouseButton": 2
+                }
+            ],
+            "WindowHandling": {
+                "DefaultLayoutId": "{2bd3c71a-1609-4641-bbe2-b9c1284fcdc1}",
+                "RestoreFloatedOnLogin": false,
+                "RestoreOnLogin": false
+            }
+        },
+        "Effects": {
+            "FlashOnSwitch": false,
+            "NavigationOsd": false,
+            "OsdOnDesktopSwitch": false
+        },
+        "ZoneSelector": {
+            "MaxRows": 2,
+            "PreviewHeight": 76,
+            "PreviewWidth": 136,
+            "TriggerDistance": 40
+        },
+        "Zones": {
+            "Border": {
+                "Radius": 4,
+                "Width": 1
+            },
+            "Colors": {
+                "Border": "#b3ffffff",
+                "Highlight": "#40ffffff",
+                "Inactive": "#2818181b"
+            },
+            "Opacity": {
+                "Active": 0.35,
+                "Inactive": 0.2
+            }
+        }
+    },
+    "Tiling": {
+        "Behavior": {
+            "RestoreFloatedOnLogin": false
+        },
+        "Enabled": false
+    },
+    "_version": 11
+}

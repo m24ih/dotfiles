@@ -15,11 +15,12 @@ Bu sayede:
 
 ---
 
-## 📁 Paket Dosyaları ve İçerikleri (18 Adet)
+## 📁 Paket Dosyaları ve İçerikleri (19 Adet)
 
 | Dosya | Kategori / Açıklama | Başlıca Paketler |
 | :--- | :--- | :--- |
 | [`base.txt`](base.txt) | **Zorunlu Temel Sistem:** Derleme araçları, dosya yönetim ve temel komutlar | `git`, `base-devel`, `stow`, `which`, `curl`, `wget`, `bash-completion`, `sudo`, `xdg-user-dirs` |
+| [`kde.txt`](kde.txt) | **KDE Plasma Eklentileri:** KWin pencere yönetimi ve PlasmaZones | `plasmazones-bin` |
 | [`niri.txt`](niri.txt) | **Niri Compositor:** Scrollable-tiling Wayland ortamı | `niri`, `xwayland-satellite`, `fuzzel`, `swaybg` |
 | [`mango.txt`](mango.txt) | **MangoWM:** Hafif ve akıcı Wayland pencere yöneticisi | `mangowm`, `wlr-randr` |
 | [`ghostty.txt`](ghostty.txt) | **Ghostty Terminal:** Modern GPU hızlandırmalı terminal | `ghostty` |

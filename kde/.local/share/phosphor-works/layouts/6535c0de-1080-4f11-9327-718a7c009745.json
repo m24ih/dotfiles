@@ -1,0 +1,30 @@
+{
+    "aspectRatioClass": "standard",
+    "description": "Asymmetric 65/35 split for 1080p coding",
+    "id": "{6535c0de-1080-4f11-9327-718a7c009745}",
+    "name": "Columns (65/35)",
+    "zones": [
+        {
+            "id": "{6535c0de-1080-4f11-9327-000000000001}",
+            "name": "Main",
+            "relativeGeometry": {
+                "height": 1,
+                "width": 0.65,
+                "x": 0,
+                "y": 0
+            },
+            "zoneNumber": 1
+        },
+        {
+            "id": "{6535c0de-1080-4f11-9327-000000000002}",
+            "name": "Side",
+            "relativeGeometry": {
+                "height": 1,
+                "width": 0.35,
+                "x": 0.65,
+                "y": 0
+            },
+            "zoneNumber": 2
+        }
+    ]
+}

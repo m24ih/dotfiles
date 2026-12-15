@@ -1,0 +1,2 @@
+# KDE Plasma pencere yönetimi eklentileri
+plasmazones-bin

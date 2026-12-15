@@ -179,6 +179,7 @@ get_module_title() {
 
 get_module_package_file() {
     case "$1" in
+        kde)          echo "packages/kde.txt" ;;
         niri)         echo "packages/niri.txt" ;;
         mango)        echo "packages/mango.txt" ;;
         ghostty)      echo "packages/ghostty.txt" ;;

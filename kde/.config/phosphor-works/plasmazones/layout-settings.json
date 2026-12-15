@@ -1,0 +1,297 @@
+{
+    "_version": 1,
+    "autotile:cascade": {
+        "hiddenFromSelector": true
+    },
+    "autotile:centered-master": {
+        "hiddenFromSelector": true
+    },
+    "autotile:cluster": {
+        "hiddenFromSelector": true
+    },
+    "autotile:corner-master": {
+        "hiddenFromSelector": true
+    },
+    "autotile:dwindle": {
+        "hiddenFromSelector": true
+    },
+    "autotile:floating-center": {
+        "hiddenFromSelector": true
+    },
+    "autotile:focus-sidebar": {
+        "hiddenFromSelector": true
+    },
+    "autotile:grid": {
+        "hiddenFromSelector": true
+    },
+    "autotile:horizontal-deck": {
+        "hiddenFromSelector": true
+    },
+    "autotile:paper": {
+        "hiddenFromSelector": true
+    },
+    "autotile:quadrant-priority": {
+        "hiddenFromSelector": true
+    },
+    "autotile:rows": {
+        "hiddenFromSelector": true
+    },
+    "autotile:spiral": {
+        "hiddenFromSelector": true
+    },
+    "autotile:spread": {
+        "hiddenFromSelector": true
+    },
+    "autotile:stair": {
+        "hiddenFromSelector": true
+    },
+    "autotile:tatami": {
+        "hiddenFromSelector": true
+    },
+    "autotile:theater": {
+        "hiddenFromSelector": true
+    },
+    "autotile:wide": {
+        "hiddenFromSelector": true
+    },
+    "autotile:zen": {
+        "hiddenFromSelector": true
+    },
+    "{0c9585bc-ecae-4e87-a6b8-9d34e9b791f2}": {
+        "hiddenFromSelector": true
+    },
+    "{1c85ee9a-25f6-4109-a074-b0bc7072418c}": {
+        "hiddenFromSelector": true,
+        "showZoneNumbers": true,
+        "zoneAppearance": {
+            "{05950b84-ede6-4b5f-84aa-b868d6d514c3}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{4913de3a-42c9-4ad8-be7a-fff32e2ec5ca}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{d72b094d-e3ff-412f-9ba7-f660853f19bc}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{f8c77e53-3189-492e-bb6b-d8086f28f4bc}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            }
+        }
+    },
+    "{2fda280b-728a-4ad6-9969-b94014017ba8}": {
+        "hiddenFromSelector": true,
+        "showZoneNumbers": true,
+        "zoneAppearance": {
+            "{79e898a5-8382-4936-b70e-9806c625515e}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{8ac204f9-7668-4aad-9aae-9ceae82dc2a2}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{9bab6287-4ca2-4148-ba9b-0497cf03c9ca}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{f1be23ab-dd54-4562-afe0-9024be856142}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            }
+        }
+    },
+    "{6535c0de-1080-4f11-9327-718a7c009745}": {
+        "showZoneNumbers": true,
+        "zoneAppearance": {
+            "{6535c0de-1080-4f11-9327-000000000001}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{6535c0de-1080-4f11-9327-000000000002}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            }
+        }
+    },
+    "{678892d8-b63a-41a9-81b9-78caa95878e7}": {
+        "hiddenFromSelector": true,
+        "showZoneNumbers": true,
+        "zoneAppearance": {
+            "{2bb43b1d-3506-40b7-8f2b-e0fe59c0e90e}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{93b382be-8b48-496b-b53c-88bef2c46787}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{b14ed13c-17cd-4da2-ba0a-8dae3b61dba2}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            }
+        }
+    },
+    "{a11899b1-f0e3-4425-9363-acb71726c566}": {
+        "hiddenFromSelector": true
+    },
+    "{a40ad8ca-2d60-4418-92cc-01b83420918e}": {
+        "hiddenFromSelector": true
+    },
+    "{a83addbc-1907-45a8-a3d5-59dedf079030}": {
+        "hiddenFromSelector": true,
+        "showZoneNumbers": true,
+        "zoneAppearance": {
+            "{27c70418-33e8-480b-bdbc-8b4e8bb8c772}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{6df407a3-3439-46a8-9bd5-aa91b1d95f3a}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{ade74fcb-7367-46f1-a78f-0fc16b745aa9}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{c58df21e-a91c-45b2-b3c6-058aaebcb792}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            }
+        }
+    },
+    "{b8669c74-947a-4551-ba8b-79b6444439e8}": {
+        "hiddenFromSelector": true
+    },
+    "{c6619bf8-7ed7-4bdc-865d-36028fcb7462}": {
+        "hiddenFromSelector": true,
+        "showZoneNumbers": true,
+        "zoneAppearance": {
+            "{a17d6c7f-911a-4966-8043-6398cacbf763}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            },
+            "{ca152543-1095-4d06-9a9d-7be527c8ed2f}": {
+                "activeOpacity": 0.5,
+                "borderColor": "#c8ffffff",
+                "borderRadius": 8,
+                "borderWidth": 2,
+                "highlightColor": "#800078d4",
+                "inactiveColor": "#40808080",
+                "inactiveOpacity": 0.3,
+                "useCustomColors": false
+            }
+        }
+    }
+}
