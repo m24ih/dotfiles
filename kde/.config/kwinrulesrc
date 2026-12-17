@@ -1,5 +1,14 @@
+[06f58466-38d0-4f4b-80ab-0fc35f3bf1da]
+Description=Vivaldi on Desktop 1
+desktops=dddf74c1-b395-46a4-8c28-f9089e750e97
+desktopsrule=3
+types=1
+wmclass=^(vivaldi-bin|vivaldi-stable|vivaldi)$
+wmclassmatch=3
+
 [101ef03c-9c82-440f-b9f3-e6be51632e5f]
 Description=Application settings for proton-pass
+Enabled=false
 excludefromcapture=true
 excludefromcapturerule=3
 wmclass=electron proton-pass
@@ -16,10 +25,23 @@ wmclasscomplete=true
 wmclassmatch=1
 
 [3cb94f13-6573-4d66-b765-dbb29df2ce97]
-Description=Application settings for md.obsidian.Obsidian
+Description=Application settings for obsidian
+desktops=c53d03a0-94e4-471b-87af-1ecd9145bddb
+desktopsrule=3
+maximizehoriz=true
+maximizehorizrule=3
+maximizevert=true
+maximizevertrule=3
 wmclass=md.obsidian.Obsidian
-wmclasscomplete=true
 wmclassmatch=1
+
+[50bd7af2-b7fd-403e-9915-9f8b1693db11]
+Description=Jellyfin on Desktop 7
+desktops=12d5433f-a647-41e6-b61e-0a989c272aa6
+desktopsrule=3
+types=1
+wmclass=jellyfin
+wmclassmatch=2
 
 [7157f168-d0c0-42e0-b4fa-36981abbcc8b]
 Description=Vivaldi Picture-in-Picture Always on Top
@@ -32,20 +54,55 @@ wmclassmatch=1
 
 [851e5dbf-cbae-4d51-8367-824fa69d6db2]
 Description=Application settings for org.keepassxc.KeePassXC
+Enabled=false
 excludefromcapture=true
 excludefromcapturerule=3
 wmclass=keepassxc org.keepassxc.KeePassXC
 wmclasscomplete=true
 wmclassmatch=1
 
+[8a41c9cc-20a1-4176-b572-179f448c096b]
+Description=Steam Notification Toasts No Focus
+acceptfocus=false
+acceptfocusrule=2
+fsplevel=4
+fsplevelrule=2
+title=notificationtoasts
+titlematch=2
+wmclass=^steam$
+wmclassmatch=3
+
 [General]
-Order=a4f9d2c1-8b3e-47a0-9c5f-2e1d6b804a12,3cb94f13-6573-4d66-b765-dbb29df2ce97,851e5dbf-cbae-4d51-8367-824fa69d6db2,b935f93e-c754-41ca-9d7b-04ab3e601955,101ef03c-9c82-440f-b9f3-e6be51632e5f,244f0816-5eac-4c68-8f60-6c2044eb17b7,fe06f700-35a2-4ffe-af8a-a5ea68e5d7e2,7157f168-d0c0-42e0-b4fa-36981abbcc8b
+Order=a4f9d2c1-8b3e-47a0-9c5f-2e1d6b804a12,3cb94f13-6573-4d66-b765-dbb29df2ce97,851e5dbf-cbae-4d51-8367-824fa69d6db2,b935f93e-c754-41ca-9d7b-04ab3e601955,101ef03c-9c82-440f-b9f3-e6be51632e5f,244f0816-5eac-4c68-8f60-6c2044eb17b7,fe06f700-35a2-4ffe-af8a-a5ea68e5d7e2,7157f168-d0c0-42e0-b4fa-36981abbcc8b,b5e8c3d2-9c4f-48b1-8d6a-3f2e7c915b23,06f58466-38d0-4f4b-80ab-0fc35f3bf1da,b00424e7-e1b2-4c28-b0db-8ed1f66e6dc6,8a41c9cc-20a1-4176-b572-179f448c096b,50bd7af2-b7fd-403e-9915-9f8b1693db11,d3e40fa1-fc05-4242-8763-34f77a5426e0,e5f529df-414a-4b3f-b972-d47925d94991
 
 [a4f9d2c1-8b3e-47a0-9c5f-2e1d6b804a12]
 Description=Antigravity (2. Hesap) on Virtual-TabletEkran
+desktopfile=antigrav-02
+desktopfilerule=2
+desktops=3ca8efa8-2e92-445f-a9c4-9146767fdc7f
+desktopsrule=3
 screen=0
 screenrule=2
 wmclass=antigrav-02
+wmclassmatch=1
+
+[b00424e7-e1b2-4c28-b0db-8ed1f66e6dc6]
+Description=Steam on Desktop 6 (Silent)
+desktops=dc022cb7-6cb6-4d89-8c0d-efbd77219470
+desktopsrule=3
+fsplevel=4
+fsplevelrule=2
+types=1
+wmclass=^steam$
+wmclassmatch=3
+
+[b5e8c3d2-9c4f-48b1-8d6a-3f2e7c915b23]
+Description=Antigravity (3. Hesap) Desktop File
+desktopfile=antigrav-03
+desktopfilerule=2
+desktops=d2ccbfac-f4c1-40d5-87bc-a6ff4021f1d3
+desktopsrule=3
+wmclass=antigrav-03
 wmclassmatch=1
 
 [b935f93e-c754-41ca-9d7b-04ab3e601955]
@@ -58,11 +115,31 @@ wmclass=\sBitwarden
 wmclasscomplete=true
 wmclassmatch=1
 
+[d3e40fa1-fc05-4242-8763-34f77a5426e0]
+Description=Vesktop on Desktop 8 (Silent)
+desktops=339b6c65-2c0c-4995-9fed-937eb095c2e3
+desktopsrule=3
+fsplevel=4
+fsplevelrule=2
+types=1
+wmclass=^vesktop$
+wmclassmatch=3
+
+[e5f529df-414a-4b3f-b972-d47925d94991]
+Description=Limusic on Desktop 9
+desktops=951fbeb1-d657-450c-853c-bc0e2ff61a32
+desktopsrule=3
+types=1
+wmclass=limusic
+wmclassmatch=2
+
 [fe06f700-35a2-4ffe-af8a-a5ea68e5d7e2]
 Description=Fladder Maximized
+desktops=12d5433f-a647-41e6-b61e-0a989c272aa6
+desktopsrule=3
 maximizehoriz=true
 maximizehorizrule=3
 maximizevert=true
 maximizevertrule=3
-wmclass=Fladder
-wmclassmatch=1
+wmclass=fladder
+wmclassmatch=2
