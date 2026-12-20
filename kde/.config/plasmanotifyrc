@@ -23,6 +23,9 @@ ShowInHistory=false
 Seen=true
 ShowPopupsInDndMode=true
 
+[Applications][discord]
+Seen=true
+
 [Applications][droidloom-70c0bd4a6e3f1ac1f5f8ce9e868c58d4]
 Seen=true
 
@@ -57,6 +60,9 @@ Seen=true
 Seen=true
 
 [Applications][waydroid.com.aurora.store]
+Seen=true
+
+[Applications][waydroid.org.adaway]
 Seen=true
 
 [Applications][waydroid.org.fdroid.fdroid]

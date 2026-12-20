@@ -6,7 +6,7 @@ After=graphical-session-pre.target
 [Service]
 Type=simple
 WorkingDirectory=%h/.local/share/gamesir-connect/current/app
-ExecStart="%h/.local/share/gamesir-connect/current/runtime/bin/node" "%h/.local/share/gamesir-connect/current/app/service/index.js"
+ExecStart="/usr/bin/node" "%h/.local/share/gamesir-connect/current/app/service/index.js"
 Restart=on-failure
 RestartSec=3
 
